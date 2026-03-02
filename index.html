@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Esraa ❤️</title>
+
+<style>
+body{
+  margin:0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+  overflow:hidden;
+  text-align:center;
+  color:#fff;
+}
+
+.container{
+  position:relative;
+  z-index:2;
+  padding:40px 20px;
+}
+
+h1{
+  font-size:40px;
+  margin-bottom:10px;
+  animation:fadeIn 2s ease;
+}
+
+p{
+  font-size:20px;
+  line-height:1.8;
+  max-width:700px;
+  margin:20px auto;
+  animation:fadeIn 3s ease;
+}
+
+button{
+  margin-top:20px;
+  padding:12px 25px;
+  border:none;
+  border-radius:30px;
+  font-size:16px;
+  cursor:pointer;
+  background:white;
+  color:#ff4b6e;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:scale(1.1);
+  background:#ffe6eb;
+}
+
+.heart{
+  position:absolute;
+  font-size:20px;
+  animation:float 6s linear infinite;
+  opacity:0.8;
+}
+
+@keyframes float{
+  0%{transform:translateY(100vh) scale(1);}
+  100%{transform:translateY(-10vh) scale(1.5);}
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+.cake{
+  font-size:70px;
+  margin-top:20px;
+}
+
+#message{
+  display:none;
+  margin-top:20px;
+  font-size:22px;
+  animation:fadeIn 2s ease;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>🎂 كل عام وانتِ بخير يا اسراء ❤️</h1>
+
+  <p>
+    اليوم مش يوم عادي… اليوم يوم شخص وجوده بيعمل فرق حقيقي.  
+    بتمنالك سنة جديدة مليانة فرح، راحة، نجاح، وأيام خفيفة على قلبك.  
+    تضحكي أكتر، تحققي أحلامك أسرع، وتعيشي كل لحظة وانتِ مطمئنة.  
+    وجودك بالحياة لحاله سبب كافي إنها تكون أجمل 🤍
+  </p>
+
+  <div class="cake">🎂✨</div>
+
+  <button onclick="blowCandles()">تمني امنية وانفخي الشموع 🎉</button>
+
+  <div id="message">
+    🎊 أمنيتك تحققت…  
+    وإن شاء الله كل سنة بتكوني أقرب لكل شي بتحبيه ❤️
+  </div>
+</div>
+
+<script>
+// قلوب متحركة
+function createHeart(){
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML="❤️";
+  heart.style.left=Math.random()*100+"vw";
+  heart.style.fontSize=(15+Math.random()*25)+"px";
+  heart.style.animationDuration=(4+Math.random()*4)+"s";
+  document.body.appendChild(heart);
+
+  setTimeout(()=>{
+    heart.remove();
+  },7000);
+}
+
+setInterval(createHeart,400);
+
+// زر الشموع
+function blowCandles(){
+  document.querySelector(".cake").innerHTML="🎂💨";
+  document.getElementById("message").style.display="block";
+}
+</script>
+
+</body>
+</html>
